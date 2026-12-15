@@ -27,4 +27,5 @@ jobs:
         uses: wcm-io-devops/github-action-maven-build@v1
         with:
           java-version: ${{ matrix.java }}
+          maven-executable: ./mvnw
           maven-additional-args: ${{ matrix.profile }}
